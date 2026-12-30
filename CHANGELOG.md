@@ -6,6 +6,11 @@
 - Track "+1 on your next move" bonuses on character sheets. Moves that grant one (e.g. Secure an Advantage, Gain Ground) get a button on the roll card to add it, and the roll dialog offers pending bonuses on action rolls, removing them once spent.
 - Roll cards offer buttons for the plain gains a move outcome gives, like "+2 momentum" or "+1 spirit", including "choose one / choose two" options ([#366](https://github.com/ben/foundry-ironsworn/issues/366))
 
+## 1.28.6
+
+- Add `ironswornLocationKlassOptions`, `ironswornLocationOracles` and `ironswornLocationKlassTable` hooks so modules can add location types (such as new planet classes) and their oracles to the location sheet; a module type with a `group` is listed under that heading, and a module oracle with `uuids` rolls one of those tables at random; a type option's `nameTable` can be a list to pick from at random, for any location type. Add `ironswornMoveOracles` (modules can add oracles to a move's oracle buttons) and `ironswornCharacterNameTables` (modules can roll their own tables for a random Starforged or Ironsworn character name; the data names its `ruleset`) `ironswornSiteCompendiums` (modules can add their own theme and domain compendium buttons to a Delve site's empty slots) and `ironswornCompendiums` (modules can add their asset, foe and move compendiums to the asset browser, foe browser and move list, one category per folder, optionally filtered by folder, colored by the folder's color or a `color` the module gives, beside the Custom folders) hooks
+- The move sheet widens itself when it opens so that no move category title wraps, up to the edge of the screen
+
 ## 1.28.5
 
 - Fix typos in Lodestar pack IDs ([#1104](https://github.com/ben/foundry-ironsworn/pull/1104))
